@@ -1,1 +1,1 @@
-[contents of the textbook](https://github.com/xinzhisun/4U/wiki/content-of-the-textbook) - [Cheat Sheet](https://github.com/xinzhisun/4U/wiki/references)
+[contents of the textbook](https://github.com/xinzhisun/4U/wiki/content-of-the-textbook) - [references](https://github.com/xinzhisun/4U/wiki/references)
