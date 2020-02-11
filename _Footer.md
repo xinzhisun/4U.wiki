@@ -1,1 +1,1 @@
-[contents of the textbook](https://github.com/xinzhisun/4U/wiki/content-of-the-textbook) - [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet) - [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ) - [API Reference](http://onevcat.github.io/Kingfisher/)
+[contents of the textbook](https://github.com/xinzhisun/4U/wiki/content-of-the-textbook) - [Cheat Sheet](https://github.com/xinzhisun/4U/wiki/references)
